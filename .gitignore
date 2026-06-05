@@ -1,0 +1,28 @@
+# Virtual Environments (where your project dependencies live)
+venv/
+.venv/
+env/
+
+# Python cache files (automatically generated, no need to track)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables / API Keys (CRITICAL for security)
+.env
+
+# Scraped Data outputs (keeps your repo clean)
+*.csv
+*.json
+*.xlsx
+
+# Editor folders
+.vscode/
+.idea/
+
+# Python package metadata
+pip-wheel-metadata/
+*.egg-info/
+
+# Logs
+*.log
